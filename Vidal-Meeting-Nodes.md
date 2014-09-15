@@ -1,4 +1,4 @@
-## Sept 15
+### Sept 15
 
 John Philips missed the meeting.
 

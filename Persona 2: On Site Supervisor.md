@@ -1,1 +1,4 @@
-Stub for Milestone 4.
+Jenny is 25 years old and a teacher at Rosewood Elementary School. She teaches a class of third graders everything they need to know from basic math to social studies and countries to reading and writing. She loves her job very much and has created a good relationship between her students and herself. Jenny eventually wants to become a high school algebra teacher, but she knows will get to that point in her life later. Her school just received 30 new iPads in a grant from the government. Jenny plans on using these iPads to further the education of her students. She knows there are great games and apps that can stimulate learning. Jenny will have to supervise the kids however, to make sure the iPads are being used properly.
+
+Goal:
+To use iPads as a learning tool for her students so that they may further their education, all while using the iPads safe and effectively.

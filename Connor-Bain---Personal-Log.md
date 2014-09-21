@@ -1,9 +1,13 @@
 Personal Log
 
-Week 1.
-
 9/7 Met with group and discussed how we will get in touch with each other and what we will do when planning the future meetings
 
 9/11 Emailed client and set up first meeting
 
 9/14 Met and discussed Milestone 4
+
+9/15 Met with Dr. Vidal; met with client; started brainstorming ideas
+
+9/16 Downloaded Xcode 6.0 and Swift; played around in Xcode for awhile
+
+9/18 Met with group to discuss Milestone 5; refer to meeting minutes in Google Group

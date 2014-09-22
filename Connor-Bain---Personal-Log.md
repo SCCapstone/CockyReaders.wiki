@@ -11,3 +11,5 @@ Personal Log
 9/16 Downloaded Xcode 6.0 and Swift; played around in Xcode for awhile
 
 9/18 Met with group to discuss Milestone 5; refer to meeting minutes in Google Group
+
+9/21 Emailed client about feature questions; also decided to actually go on CRE trip

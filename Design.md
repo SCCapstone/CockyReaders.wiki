@@ -1,2 +1,3 @@
-Stub for designs for Milestone 6.
+Reading Interface:
 ![](https://www.dropbox.com/s/0skp7b2b5kn0h6w/book_design.png?dl=1)
+This interface is pretty self-explantory. We provide a touch-based reading environment similar to other e-readers. We use swiping to navigate pages and have a progress bar on the bottom of the screen that fades in and out after each page swipe. We also provide a floating "Menu" button so students can return to the main menu. We also feature a builtin iOS function for defining words.

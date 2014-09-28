@@ -1,3 +1,13 @@
+**Color Palette:**
+Primary Colors
+1. 'Garnet' - CMYK PMS 202 - 0/100/61/43 - 73000A 
+2. 'Black' - CMYK BLACK - 0/0/0/100
+
+Secondary Colors
+1. 'Palmetto Blue' - PMS 653 - CMYK 100/62/0/20 - RGB 33/87/138
+2. 'State House Gray' - PMS Cool Gray 5 - CMYK 0/0/0/29 - RGB 178/180/179
+3. 'Sweet Grass' - PMS 390 - CMYK 22/0/100/8 - RGB 182/191/0
+
 Login Page:
 ![](https://www.dropbox.com/s/h99e9aasrra7wkj/login_design.png?dl=1)
 The login page provides an interface for students to login to their accounts.

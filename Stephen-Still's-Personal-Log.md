@@ -3,3 +3,12 @@ On 9/7 we met in swearingen and discussed meeting times, contact information, an
 
 **9/14**
 Met group at swearingen again and discussed milestone 4. Also discussed contacting/meeting our Cocky Reader's client to further develop the app.
+
+**9/15**
+Two of our group members met with our clients and discussed some possible pieces of the app.
+
+**9/18**
+Met with the group again and talked about milestone 5. Tiana volunteered to draw up the rough designs. Also discussed a trip with CRE to two different schools on 10/3.
+
+**9/28**
+Met with group and discussed milestone 6. We all downloaded the Balsamiq tool and created the different screens for our app. We also uploaded them all onto our group dropbox and to the wiki page.

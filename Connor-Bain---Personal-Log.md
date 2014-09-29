@@ -15,3 +15,5 @@ Personal Log
 9/21 Emailed client about feature questions; also decided to actually go on CRE trip
 
 9/23 Heard back from client and added features to GitHub issues
+
+9/28 Met with team for Milestone 6; uploaded designs/layouts to GitHub

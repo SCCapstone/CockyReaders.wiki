@@ -11,7 +11,7 @@ TODO for next meeting:
 1. In what formate are the books stored? If you can, go for an open standard like [epub](http://en.wikipedia.org/wiki/EPUB). 
 2. Does the app need to read aloud? Using a soundtrack or synthesizer?
 3. Determine how you will implement the server-side. It looks like you will need a simple website plus a REST API for pushing (only?) json data. Which framework will you use? Where will the server run?
-4. Can you use [phonegap](http://phonegap.com/) instead of building a native app?
+4. Can you use [phonegap](http://phonegap.com/) instead of building a native app? Given that your app will mostly just be displaying text, it makes sense. As a bonus, it would also run on Android tablets.
 5. After you determine your platforms, start reading about them.
 
 ### Sept 15

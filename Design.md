@@ -23,7 +23,7 @@ The login page provides an interface for students to login to their accounts.
 This page provides the interface necessary to register for an account. We ask for name, teacher name, library card number, lunch pin, and grade.
 
 **Bookshelf:**
-![](https://www.dropbox.com/s/8o31fi8ekjwpesx/register_design.png?dl=1)
+![](https://www.dropbox.com/s/8o31fi8ekjwpesx/bookshelf_design.png?dl=1)
 Each student's bookshelf will serve as the main menu. They'll be able to select a book by picking a cover. Scrolling is based on swiping.
 
 **Reading Interface:**

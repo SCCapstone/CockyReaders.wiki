@@ -3,3 +3,5 @@
 - 9/12 Started milestone 4 with the project description and began working on tutorials for the iOS platform.
 - 9/15 Met with client.
 - 9/18 Met with group and discussed milestone 5 and what was discussed with client.
+- 9/23 Uploaded rough designs.
+- 9/31 Met with group and did milestone 6.

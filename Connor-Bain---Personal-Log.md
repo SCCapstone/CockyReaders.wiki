@@ -19,3 +19,7 @@ Personal Log
 9/28 Met with team for Milestone 6; uploaded designs/layouts to GitHub
 
 9/29 Met with Dr. Vidal; looked into database design (reviewed 242 stuff)
+
+10/1 Investigated possibilities of administrator view (still haven't heard back from CRE people)
+
+10/3 Went on Cocky's Reading Express Trip

@@ -4,12 +4,20 @@ Login Page
 Registration Page
 ![](https://www.dropbox.com/s/8o31fi8ekjwpesx/register_design.png?dl=1)
 
-The registration page will create new users and save them to a database to be determined later. (still need to hear back from client) The user will be routed to this page if they do not have a login already.  In the top entry line, the user will insert their first and last name in alphabetic character form. We will parse it to get just the first and last name and save it to the database. 
-The second line will Take the teachers name again just in alphabetic character form. After parsing off any Ms., Miss, Mrs., or Mr. we will save the teacher's name to the database. With this upon hearing from the client we will know if they want us to assign each individual student to certain classes/administrators through this record.  
+The registration page will create new users and save them to a database to be determined later. (still need to hear back from client) The user will be routed to this page if they do not have a login already. 
+
+In the top entry line, the user will insert their first and last name in alphabetic character form. We will parse it to get just the first and last name and save it to the database. 
+
+The second line will Take the teachers name again just in alphabetic character form. After parsing off any Ms., Miss, Mrs., or Mr. we will save the teacher's name to the database. With this upon hearing from the client we will know if they want us to assign each individual student to certain classes/administrators through this record. 
+ 
 The third line will require and integer amount to be input and will be saved as the primary key in the database for each user. Since no child should have the same library card number, I feel like this will be the best use for this, as well as being the user's password to get into the app. 
+
 The fourth line will also require an integer input for the users lunch pin to be saved to the database.  This will be a backup system in the chance that the user forgets his/her library card number.
+
 The fifth line and number selection will allow each user to select their grade. After selecting their grade it will be saved to the database for demographic reason for each grade.
+
 Another possible addition to this page will be another input for the students school. From a dropdown menu the user can choose their school, again for demographic reasons for the administrators.
+
 After finishing the user will click the "I'm Done" button and be rerouted to the login page, where they will login using the information provided to access the app. If the user has already been created prior to being routed to the register page they will be rerouted to a validation page, and will be able to retrieve their login information.
 
 Bookshelf

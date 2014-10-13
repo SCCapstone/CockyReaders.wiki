@@ -34,6 +34,14 @@ After finishing the user will click the "I'm Done" button and be rerouted to the
 Bookshelf
 ![](https://www.dropbox.com/s/8eqdjx9eldvtjtb/bookshelf_design.png?dl=1)
 
+The bookshelf page will be the main page the users will be interacting with, besides the books the user is reading. It will consist of several books, from which the user can choose to read, a button to log out, and a scroll bar on the right side of the page to allow the user to view all of his/her books. At the center top of the page, their will be a title that reads Student's Book Shelf, except using the student's actual name. Under each book icon will be the book's title.
+
+Each button plays an integral part in navigating the app. The log out button will stop recording the student's information/progress and sign the user out of the app while returning the user to the log in screen.
+
+Clicking on any of the book icons will take the user to the book's reading page. At most, the user should only be able to see 6 books at a single time. Clicking on the book's title will also take the user to the books reading page.
+
+The scroll bar on the right hand side of the page will control what 'shelf' the user will be looking at. With the addition of the scroll bar, the user can now cycle through more books to choose from in the user's shelf. The user will not necessarily have to click the scroll bar on the right hand side of the page to scroll, but merely tapping anywhere on the page and dragging up and down, except when tapping the log out button.
+
 Reading Page
 ![](https://www.dropbox.com/s/0skp7b2b5kn0h6w/book_design.png?dl=1)
 

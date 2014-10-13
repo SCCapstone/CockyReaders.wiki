@@ -4,6 +4,8 @@ Tiana did not attend.
 
 Team is behind schedule. You need to pick a platform and start coding (to learn) ASAP. Make some decisions for the client if he is unavailable.
 
+For the December demo you will need to have an app that runs on the ipad and can download a book from your server and show it to the user. The app should also be able to send some data back up to the server, like the fact that the user opened the book.
+
 Design OK. Will revise again once team picks a platform. 
 
 Client wants to use mp3 of read aloud book.

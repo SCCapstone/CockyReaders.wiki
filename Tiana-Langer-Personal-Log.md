@@ -6,3 +6,4 @@
 - 9/22 Uploaded rough designs.
 - 9/28 Met with group and did milestone 6.
 - 9/29 Met with Dr. Vidal, went over designs
+- 10/12 created Requirements page for Milestone 7 and did the registration page section

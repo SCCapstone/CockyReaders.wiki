@@ -46,3 +46,5 @@ The progress bar will indicate how far the student has progressed in the book. I
 The "Bookshelf" button will be a button that returns the user to the bookshelf. It will also disappear 5 seconds after a page turn and reappear on the next page turn or a screen tap.
 
 The touch and hold context menu will appear when a user selects a word. It will present the definition of the word selected. This will communicate with iOS's internal dictionary (through the dictionary API). Whenever this operation is conducted, we log the word that was looked up in the local database. When the internet is available we upload to the online database.
+
+This interface needs to be as fluid as possible. We'll aim for no page turn animation lag for now.

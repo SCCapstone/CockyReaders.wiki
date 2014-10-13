@@ -1,3 +1,21 @@
+### Oct 13
+
+Tiana did not attend.
+
+Team is behind schedule. You need to pick a platform and start coding (to learn) ASAP. Make some decisions for the client if he is unavailable.
+
+Design OK. Will revise again once team picks a platform. 
+
+Client wants to use mp3 of read aloud book.
+
+Server needs? Teacher assigns books to students.
+
+TODO for next meeting
+
+1. Book format? from previous mtg.
+2. Need to pick platform. Everyone build Hello World app in the platform. **Important**
+3. Looks like we need a server? so, Rails? google app engine? Where does the admin assign books? in the pad or the webapp? how does the admin get the data? when to upload data from the app?...answers go into Functional Reqs document.
+
 ### Sep 29
 
 Kim Jeffcoat, Christine Shelek are contact people. They use Storia.
@@ -8,7 +26,7 @@ Each ipad is used by many in the classroom. Push data to server.
 
 TODO for next meeting:
 
-1. In what formate are the books stored? If you can, go for an open standard like [epub](http://en.wikipedia.org/wiki/EPUB). 
+1. In what format are the books stored? If you can, go for an open standard like [epub](http://en.wikipedia.org/wiki/EPUB). 
 2. Does the app need to read aloud? Using a soundtrack or synthesizer?
 3. Determine how you will implement the server-side. It looks like you will need a simple website plus a REST API for pushing (only?) json data. Which framework will you use? Where will the server run?
 4. Can you use [phonegap](http://phonegap.com/) instead of building a native app? Given that your app will mostly just be displaying text, it makes sense. As a bonus, it would also run on Android tablets.

@@ -36,3 +36,13 @@ Bookshelf
 
 Reading Page
 ![](https://www.dropbox.com/s/0skp7b2b5kn0h6w/book_design.png?dl=1)
+
+The reading page is for just that: reading. The main interface for this page consists of two swipe motions, a progress bar, a menu button, and a touch-and-hold context menu.
+
+The two swipe motions correspond to a page turn (these page turns will be animated). A swipe left turns to the next page. A swipe right turns to the previous page. Every time a page is swiped, the user's current location is updated so we can track their progress and save it. This will be saved to a local database and then uploaded to the online database if internet is available.
+
+The progress bar will indicate how far the student has progressed in the book. It will also display the current page number below the bar. This bar (and associated page number) will disappear 5 seconds after a page turn and reappear after the next page turn or when the screen is tapped.
+
+The "Bookshelf" button will be a button that returns the user to the bookshelf. It will also disappear 5 seconds after a page turn and reappear on the next page turn or a screen tap.
+
+The touch and hold context menu will appear when a user selects a word. It will present the definition of the word selected. This will communicate with iOS's internal dictionary (through the dictionary API). Whenever this operation is conducted, we log the word that was looked up in the local database. When the internet is available we upload to the online database.

@@ -1,6 +1,17 @@
 Login Page
 ![](https://www.dropbox.com/s/h99e9aasrra7wkj/login_design.png?dl=1)
 
+The login page allows user's to easily login and gain access to the actual features of the application. 
+The layout of the page is pretty standard for a login page. The title at the top attracts the user's attention. There will be at least a picture of Cocky on the page. The clients wanted us to be very liberal with our use of the beloved mascot and the login page seems like an ideal spot for him. 
+
+The first non-cosmetic element of this page is the Username entry line. Here the user, whether they are a student or a teacher will enter their username, which is derived from information gathered from the registration page linked off of this page. The Username is one of two elements required to login.
+
+The other being the Library Card Number which functions as our password here. We will take the Username and Library Card Number and check them against values in a database. If they match the values there then the user will be logged in upon tapping the "Login" button below the entry lines. 
+
+There is another button below the entry lines as well, the "Register" button, which simply conncets the user to our Registration page. 
+
+A button for "Forgot Password" would be a good addition to the design of this page to allow users to still login even if they forgot their Library Card Number. This would ask the user for their Lunch PIN, which functions as a secret question would in other login systems. 
+ 
 Registration Page
 ![](https://www.dropbox.com/s/8o31fi8ekjwpesx/register_design.png?dl=1)
 

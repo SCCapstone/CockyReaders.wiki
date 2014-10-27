@@ -1,3 +1,21 @@
+### Oct 27
+
+John did not attend.
+
+epub and pdf, but first epub. Will use javascript epub library for display.
+
+platform is phonegap. Team installed phonegap.
+
+Will use appengine server. You can use www.cse.sc.edu/~username public_html to host your static files, host your .apk....
+
+[iphone beta testing](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/TestingYouriOSApp/TestingYouriOSApp.html)
+
+TODO for next meeting:
+
+1. Pick js library, everyone install, learn.
+2. Source Control Milestone: everyone push/pull/commit 
+
+
 ### Oct 13
 
 Tiana did not attend.

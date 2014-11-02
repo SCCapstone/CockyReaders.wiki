@@ -1,1 +1,1 @@
-Stub for Milestone 8.
+![](https://www.dropbox.com/s/q9hj24gwygfyquj/architecture.pdf?dl=1)

@@ -20,4 +20,13 @@ Had the cocky reading express trip, but I was unable to make it due to class.
 Made the group decision to use phonegap. 
 
 **10/19**
-Completed the tutorials for phonegap (
+Completed the tutorials for phonegap (iOS and android)
+
+**10/25**
+Decided to use EPUB for our books. Connor found a library that works with phonegap.
+
+**10/31**
+HALLOWEEEEEEEEEN!!!!!!!
+
+**11/2**
+Met with group again today and created the architecture and pushed and pulled the branches.

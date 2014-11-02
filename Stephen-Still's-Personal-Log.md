@@ -12,3 +12,12 @@ Met with the group again and talked about milestone 5. Tiana volunteered to draw
 
 **9/28**
 Met with group and discussed milestone 6. We all downloaded the Balsamiq tool and created the different screens for our app. We also uploaded them all onto our group dropbox and to the wiki page.
+
+**10/3**
+Had the cocky reading express trip, but I was unable to make it due to class.
+
+**10/10**
+Made the group decision to use phonegap. 
+
+**10/19**
+Completed the tutorials for phonegap (

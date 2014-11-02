@@ -23,3 +23,17 @@ Personal Log
 10/1 Investigated possibilities of administrator view (still haven't heard back from CRE people)
 
 10/3 Went on Cocky's Reading Express Trip
+
+10/10 Met via Google Hangout; Decided to use PhoneGap; Started Xcode Hello Worl
+
+10/20 Completed PhoneGap Hello_World tutorial for iOS
+
+10/21 Completed PhoneGap Hello_World tutorial for Android and Web Browser
+
+10/25 Decided to use EPUB format for books; Found EPUB.js library
+
+10/30 Committed starting project to CockyReaders GitHub; Scheduled meeting with client about feature requests
+
+11/01 Installed AppEngine IDE to Eclipse
+
+11/02 Created architecture diagram of overall app; Opened GoogleApp Engine test database for app

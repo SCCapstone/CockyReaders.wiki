@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/q9hj24gwygfyquj/architecture.pdf?dl=1)
+![](https://www.dropbox.com/s/rsi34ypelqjwjp1/architecture.png?dl=1)

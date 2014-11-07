@@ -36,4 +36,6 @@ Personal Log
 
 11/01 Installed AppEngine IDE to Eclipse
 
-11/02 Created architecture diagram of overall app; Opened GoogleApp Engine test database for app
+11/02 Created architecture diagram of overall app; Opened GoogleApp Engine test database for app; Met with team to complete Milestones 7 and 8
+
+11/06 Implemented rough design of bookshelf page

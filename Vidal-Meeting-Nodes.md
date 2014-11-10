@@ -4,6 +4,8 @@ Tiana did not attend.
 
 Source control milestone done: team can compile and run app.
 
+Architecture document: API (URLspace for server): List all GET /book/1.epub /books/ POST /book/2?page=33. Names of the main Javascript functions and descriptions.
+
 TODO for next meeting:
 
 1. Show server working

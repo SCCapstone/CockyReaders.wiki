@@ -5,6 +5,7 @@ Tiana did not attend.
 Source control milestone done: team can compile and run app.
 
 TODO for next meeting:
+
 1. Show server working
 2. Maybe download epub
 3. Get epub library working: showing a book

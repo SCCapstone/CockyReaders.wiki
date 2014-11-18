@@ -39,3 +39,14 @@ Personal Log
 11/02 Created architecture diagram of overall app; Opened GoogleApp Engine test database for app; Met with team to complete Milestones 7 and 8
 
 11/06 Implemented rough design of bookshelf page
+
+11/10 Met with Dr. Vidal; Discussed architecture milestone; Demoed bookshelf
+
+11/11 Investigated EPUB.js; Took the GRE (not related, but a personal achievement none the less)
+
+11/12 Upload HelloWorld in Java to AppEngine (see cockyreaders-test.appspot.com)
+
+11/14 Implemented EPUB.js (haven't gotten the reader to work yet)
+
+11/18 Got EPUB reader to work with Moby Dick; Tested files on server (visit www.cse.sc.edu/~bainco/www/index.html); Synced up GitHub; Emailed group members for tasks
+

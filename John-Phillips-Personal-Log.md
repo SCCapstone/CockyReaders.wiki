@@ -1,3 +1,6 @@
+##Weeks 7-11
+I set up github on my machine and linked it to CockyReaders and made my first commit. I met with the client again and received an iPad for testing and development. Since then I have been researching the server side. 
+
 ##Week 6
 This week I set up a develop environment and am current working on a helloWorld. 
 

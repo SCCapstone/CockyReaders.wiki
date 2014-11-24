@@ -48,5 +48,6 @@ Personal Log
 
 11/14 Implemented EPUB.js (haven't gotten the reader to work yet)
 
-11/18 Got EPUB reader to work with Moby Dick; Tested files on server (visit www.cse.sc.edu/~bainco/www/index.html); Synced up GitHub; Emailed group members for tasks
+11/18 Got EPUB reader to work with Moby Dick; Tested files on server (visit www.cse.sc.edu/~bainco/www/index.html); Synced up GitHub
 
+11/23 Prepped for Vidal meeting; Communicated with group; worked on cleaning up EPUB reader; 

@@ -7,6 +7,6 @@ UNDER CONSTRUCTION
 ![](https://www.dropbox.com/s/171nh9ju16fe839/user_class.png?dl=1)
 
 # Server
-Bookshelf/id
-Book/id
-User/id
+Bookshelf/id <br>
+Book/id <br>
+User/id <br>

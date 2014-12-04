@@ -51,3 +51,7 @@ Personal Log
 11/18 Got EPUB reader to work with Moby Dick; Tested files on server (visit www.cse.sc.edu/~bainco/www/index.html); Synced up GitHub
 
 11/23 Prepped for Vidal meeting; Communicated with group; worked on cleaning up EPUB reader; 
+
+12/01 Prepped for meeting with team; finalized presentation; got ready for demo; Added several pubs
+
+12/03 Had some demo setbacks; Decided to run webapp in Chrome for demo

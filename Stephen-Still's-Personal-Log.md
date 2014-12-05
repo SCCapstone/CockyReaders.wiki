@@ -30,3 +30,21 @@ HALLOWEEEEEEEEEN!!!!!!!
 
 **11/2**
 Met with group again today and created the architecture and pushed and pulled the branches.
+
+**11/5**
+Completed the rough design for the bookshelf page.
+
+**11/10**
+Demoed the bookshelf to Vidal.
+
+**11/16**
+Looked for appropriate and free EPUB books to use in our bookshelf for more demoing.
+
+**11/22**
+Tested the server and app.
+
+**12/01**
+Finalized which EPUB books to use for our reader.
+
+**12/05**
+Practiced presentation and completed peer reviews.

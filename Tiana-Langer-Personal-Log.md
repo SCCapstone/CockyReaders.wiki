@@ -10,3 +10,7 @@
 - 10/12 created Requirements page for Milestone 7 and did the registration page section
 - 10/20 started Phonegap tutorial, downloaded and created HelloWorld app.
 - 11/2 created test branch and did first pull, commit, and push satisfying Milestone 9. Added architecture UMLs for Milestone 8.
+- 11/6 explored EPUB books. 
+- 11/18 tested server and app. 
+- 12/01 found compatible EPUB books for reader.
+- 12/05 finalized presentation and filled out peer reviews 

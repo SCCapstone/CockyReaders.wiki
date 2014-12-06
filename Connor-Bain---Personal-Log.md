@@ -55,3 +55,7 @@ Personal Log
 12/01 Prepped for meeting with team; finalized presentation; got ready for demo; Added several pubs
 
 12/03 Had some demo setbacks; Decided to run webapp in Chrome for demo
+
+12/05 Setup demo server; Finished prototype; Pushed all changes to GitHub
+
+12/06 Presented to class; filled out member evaluations

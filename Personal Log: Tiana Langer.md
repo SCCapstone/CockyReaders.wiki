@@ -13,4 +13,5 @@
 - 11/6 explored EPUB books. 
 - 11/18 tested server and app. 
 - 12/01 found compatible EPUB books for reader.
-- 12/05 finalized presentation and filled out peer reviews 
+- 12/05 finalized presentation and filled out peer reviews
+- 12/06 gave presentation and demo to class

@@ -1,1 +1,3 @@
 Welcome to the CockyReaders wiki!
+
+Our goal for the Cocky's Reading Express app is to have a user friendly web app, that incorporates incintivized reading for young children in under served elementary schools. The app will be used by these children to help them learn to appreciate the gift of reading, while making it fun with an incorporated point/reward system. Data collection from certain elements of the app will also be incorporated for school administrators to monitor the use of the app as well as the effectiveness with the students. We'll be designing a web app that will be wrapped by PhoneGap as a local iOS app.

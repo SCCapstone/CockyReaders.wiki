@@ -17,5 +17,6 @@ POST Student/{id} - updates a user<br>
 GET_Books() - fetches all books for the student<br>
 GET_Book(var isbn) - fetches book with specific ISBN<br>
 GET_Student(var id) - fetches student profile with ID<br>
-
+POST_Student(TBD) - sends updated student profile data to server<br>
+ 
 UNDER CONSTRUCTION

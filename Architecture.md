@@ -13,4 +13,9 @@ GET Book/{}?JSON=true- fetches all books for current user<br>
 GET Student/{id}?JSON=true - fetches a user based on id<br>
 POST Student/{id} - updates a user<br>
 
+# JS Functions
+GET_Books() - fetches all books for the student
+GET_Book(var isbn) - fetches book with specific ISBN
+GET_Student(var id) - fetches student profile with ID
+
 UNDER CONSTRUCTION

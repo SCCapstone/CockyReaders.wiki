@@ -59,3 +59,9 @@ Personal Log
 12/05 Setup demo server; Finished prototype; Pushed all changes to GitHub
 
 12/06 Presented to class; filled out member evaluations
+
+01/13 Emailed new team member and submitted Vidal timesheet
+
+01/18 Emailed team members to find weekly meeting time
+
+01/19 Investigated Unit testing protocols 

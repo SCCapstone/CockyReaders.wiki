@@ -65,3 +65,7 @@ Personal Log
 01/18 Emailed team members to find weekly meeting time
 
 01/19 Investigated Unit testing protocols 
+
+01/20 Scheduled weekly meeting time; Reserved meeting room
+
+01/27 First group meeting of the new semester; Discussed and then randomly assigned semester titles; Expected to submit 4 major tasks for prototype; Selected Appium platform for Unit Testing; Introduced new member to project; 

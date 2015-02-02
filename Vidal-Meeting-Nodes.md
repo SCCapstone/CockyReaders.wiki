@@ -1,3 +1,17 @@
+### Feb 2
+
+Looking into [Appium](http://appium.io/) for testing. If not, use Selenium with web version of app.
+
+For deployment/beta testing try [testflight](https://developer.apple.com/testflight/) or [the old way](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/TestingYouriOSApp/TestingYouriOSApp.html)
+
+Issues updated.
+
+For next meeting:
+
+* Install and try out appium, start working on writing test.
+* Demo
+
+
 ### Nov 10
 
 Tiana did not attend.

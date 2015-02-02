@@ -55,5 +55,8 @@ Established the new group meeting time. We meet Tuesdays at 7 in TCoop.
 **1/27**
 Received new job, I am the interface man. Settled on Appium as the testing platform.
 
+**2/1**
+SuperBowl, the Patriots WON OHH YEA BABY!!!! (unrelated side note)
+
 **2/2**
 First Vidal meeting of the semester. Also downloaded Appium.

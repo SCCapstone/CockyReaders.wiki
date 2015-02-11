@@ -1,3 +1,8 @@
+##Wednesday, February 11th
+15 days ago I had some kind of car accident that was the result of an immense headache. I have been hospitalized since, but today I was feeling well enough to try to do some work. 
+So about two weeks ago I was assigned the title of Local Master meaning I would handle the bulk of the actual local reader app. 
+Today I researched Appium, a mobile app testing platform.
+
 ##Weeks 7-11
 I set up github on my machine and linked it to CockyReaders and made my first commit. I met with the client again and received an iPad for testing and development. Since then I have been researching the server side. 
 

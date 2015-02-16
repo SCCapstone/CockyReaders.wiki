@@ -69,3 +69,13 @@ Personal Log
 01/20 Scheduled weekly meeting time; Reserved meeting room
 
 01/27 First group meeting of the new semester; Discussed and then randomly assigned semester titles; Expected to submit 4 major tasks for prototype; Selected Appium platform for Unit Testing; Introduced new member to project; 
+
+02/02-03 Got enrolled in iOS University Developer Program; Test built to iPad Mini
+
+02/05 Emailed group members about all different tasks
+
+02/10 Met again with group to make sure everyone knows what will be due during our meeting with Vidal
+
+02/14 Prepped sync methods for meeting; Diagraming stuff for sync and overwrites
+
+02/15 Meet with vidal; discuss sync

@@ -1,3 +1,16 @@
+### Feb 16
+
+John Philips and Stephen Stills did not attend.
+
+Some work on the backend and the interface.
+
+For next meeting:
+
+* User table, Reading list (users + books)
+* Need to get UI, database, users, etc. integrated into one demo.
+* **Integrated demo**
+
+
 ### Feb 2
 
 Looking into [Appium](http://appium.io/) for testing. If not, use Selenium with web version of app.

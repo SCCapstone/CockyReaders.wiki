@@ -60,3 +60,12 @@ SuperBowl, the Patriots WON OHH YEA BABY!!!! (unrelated side note)
 
 **2/2**
 First Vidal meeting of the semester. Also downloaded Appium.
+
+**2/10**
+Took the Appium tutorial. Also met with group today.
+
+**2/13** 
+Read a couple guides on HTML for designing the interface, particularly for the log-in page.
+
+**2/15**
+Missed group meeting with Vidal.

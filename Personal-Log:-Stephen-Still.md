@@ -69,3 +69,6 @@ Read a couple guides on HTML for designing the interface, particularly for the l
 
 **2/15**
 Missed group meeting with Vidal.
+
+**2/19**
+Set up Login Page.

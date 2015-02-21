@@ -72,3 +72,6 @@ Missed group meeting with Vidal.
 
 **2/19**
 Set up Login Page.
+
+**2/20**
+Created Registration Page. Still need to narrow down what info we want in order to register. As of now, the info coincides with the Registration Page found under the Design tab.

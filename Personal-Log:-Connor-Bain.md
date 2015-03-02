@@ -79,3 +79,11 @@ Personal Log
 02/14 Prepped sync methods for meeting; Diagraming stuff for sync and overwrites
 
 02/15 Meet with vidal; discuss sync
+
+02/19 Met with team; Decided on tasks for final two weeks of prototyping
+
+02/25 Finished cookie protocol;
+ 
+02/28 Started merging;
+
+03/01 Spent all day merging and fixing app;

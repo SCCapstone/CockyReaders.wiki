@@ -1,3 +1,14 @@
+### March 2
+
+App runs on tablet.
+
+Looking into using [skyepub](http://skyepub.net/) for displaying natively in iOS.
+
+for next meeting:
+
+* Make everything bigger.
+* Try skyepub
+
 ### Feb 16
 
 John Philips and Stephen Stills did not attend.

@@ -2,7 +2,8 @@
 
 App runs on tablet.
 
-Looking into using [skyepub](http://skyepub.net/) for displaying natively in iOS.
+Looking into using [skyepub](http://skyepub.net/) for displaying natively in iOS. Trying to use phonegap+skyepub. Alternatively, I think you might have to go native iOS only.
+
 
 for next meeting:
 

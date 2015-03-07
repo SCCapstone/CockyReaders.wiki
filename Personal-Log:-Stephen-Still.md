@@ -75,3 +75,12 @@ Set up Login Page.
 
 **2/20**
 Created Registration Page. Still need to narrow down what info we want in order to register. As of now, the info coincides with the Registration Page found under the Design tab.
+
+**2/23**
+Narrowed down fields needed for registration page and made the changes.
+
+**2/25**
+Added images to pull from for the app to the img folder so we can pull them when we dont have internet.
+
+**3/6**
+Edited the registration and login page to not auto-correct,fill,capitalize, and spellcheck our input boxes. Also made buttons and font bigger so it is more readable. Contacted John (long lost team member) to see if I can get the iPad mini that CRE provided to us.

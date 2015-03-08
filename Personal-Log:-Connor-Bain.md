@@ -87,3 +87,9 @@ Personal Log
 02/28 Started merging;
 
 03/01 Spent all day merging and fixing app;
+
+03/02 Demoed app for Vidal; Discovered bugs;
+
+03/05 Met with team; Made plan
+
+03/08 Hopefully fixed paging problem with EPUB.js

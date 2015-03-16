@@ -93,3 +93,5 @@ Personal Log
 03/05 Met with team; Made plan
 
 03/08 Hopefully fixed paging problem with EPUB.js
+
+03/15 Worked on style a little more

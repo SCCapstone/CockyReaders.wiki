@@ -1,9 +1,25 @@
+### March 16
+
+John Philips has dropped the class. Andrew and Stephen did not show.
+
+git authors reports the following number of lines written by each person in the current HEAD
+
+* 361345 author bainco
+*   71 author stillsr2
+*   56 author mitchem
+
+The number of lines for stillsr2 and mitchem is too low to qualify for a passing grade in 492.
+
+For RC1:
+
+* save position
+* use full page
+
 ### March 2
 
 App runs on tablet.
 
 Looking into using [skyepub](http://skyepub.net/) for displaying natively in iOS. Trying to use phonegap+skyepub. Alternatively, I think you might have to go native iOS only.
-
 
 for next meeting:
 

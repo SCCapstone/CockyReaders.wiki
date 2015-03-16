@@ -2,7 +2,7 @@
 
 John Philips has dropped the class. Andrew and Stephen did not show.
 
-git authors reports the following number of lines written by each person in the current HEAD
+git authors (a script I have) reports the following number of lines written by each person in the current HEAD
 
 * 361345 author bainco
 *   71 author stillsr2

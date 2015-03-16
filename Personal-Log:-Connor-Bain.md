@@ -95,3 +95,5 @@ Personal Log
 03/08 Hopefully fixed paging problem with EPUB.js
 
 03/15 Worked on style a little more
+
+03/16 Continued to work on interface; Had to go through and fix all mistaken merge conflicts; 

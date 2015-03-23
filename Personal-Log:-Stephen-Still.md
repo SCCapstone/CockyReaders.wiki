@@ -84,3 +84,9 @@ Added images to pull from for the app to the img folder so we can pull them when
 
 **3/6**
 Edited the registration and login page to not auto-correct,fill,capitalize, and spellcheck our input boxes. Also made buttons and font bigger so it is more readable. Contacted John (long lost team member) to see if I can get the iPad mini that CRE provided to us.
+
+**3/16**
+Missed meeting with Vidal.
+
+**3/23**
+Looked into getting the ebook to take up the whole ipad screen.

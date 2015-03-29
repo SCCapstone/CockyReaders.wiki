@@ -97,3 +97,17 @@ Personal Log
 03/15 Worked on style a little more
 
 03/16 Continued to work on interface; Had to go through and fix all mistaken merge conflicts; 
+
+03/20 Worked on interface a little more
+
+03/21 Met with team about RC1
+
+03/24 Worked on RC1; Communicated about Serverside stuff
+
+03/25 Reassigned tasks based on new goals
+
+03/26 Worked on merging in commits from Andrew
+
+03/27 Emailed group to remind about open issues
+
+03/28 Added Posting statistics functionality

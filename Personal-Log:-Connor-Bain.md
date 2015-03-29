@@ -111,3 +111,5 @@ Personal Log
 03/27 Emailed group to remind about open issues
 
 03/28 Added Posting statistics functionality
+
+03/29 Working on posting statistics still; Assigned more tasks to other group members.

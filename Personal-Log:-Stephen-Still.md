@@ -90,3 +90,6 @@ Missed meeting with Vidal.
 
 **3/23**
 Looked into getting the ebook to take up the whole ipad screen.
+
+**3/30**
+Added more Epub books to the childrens library. Also added some more buttons to the Admin view and added the home_icon to the img folder so we can pull from that.

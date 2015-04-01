@@ -113,3 +113,5 @@ Personal Log
 03/28 Added Posting statistics functionality
 
 03/29 Working on posting statistics still; Assigned more tasks to other group members.
+
+03/31 Debugged server code (which is not my responsibility); Created RC1 release; Updated readme with testing instructions.

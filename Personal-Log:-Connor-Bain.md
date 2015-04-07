@@ -114,4 +114,10 @@ Personal Log
 
 03/29 Working on posting statistics still; Assigned more tasks to other group members.
 
-03/31 Debugged server code (which is not my responsibility); Created RC1 release; Updated readme with testing instructions.
+03/31 Debugged server code (which is not my responsibility); Created RC1 release; Updated readme with testing instruction.
+
+04/05 Communicated with testing group about how to test the app; Reviewed VirtualWarRoom;
+
+04/06 Merged some changes into the master branch
+
+04/07 Scheduled meeting with client for RC1 review

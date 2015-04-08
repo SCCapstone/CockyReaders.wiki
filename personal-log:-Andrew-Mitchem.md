@@ -11,3 +11,9 @@ beginning work on LoginHandler for the server and reworking the Bookhandler to r
 new BookHandler working for retrieving books based on user data. LoginHandler ready for linking into the app just needs the return data to be cleared up for GET and data for POST to be finalized. currently uses NoSql interface for retrieving the data. handler for adding books/purchasing books need to be designed for next beta stage.   
 
 Server side is in working order with all the features needed for the fully functional app. design wise it still needs improvement and to be be more dynamic then it currently is. Datastore efficiency also could be improved with better querying structure/faster consistency checks
+
+8 April:
+Currently Implementing:
+none global administrator accounts
+server initialization page
+performance issues

@@ -121,3 +121,9 @@ Personal Log
 04/06 Merged some changes into the master branch
 
 04/07 Scheduled meeting with client for RC1 review
+
+04/09 Met with client about RC1.
+
+04/10 Update GitHub stuff; Worked on GUI updates
+
+04/12 Laid out plan for rest of semester; Added GitHub issues and assigned them to the appropriate members

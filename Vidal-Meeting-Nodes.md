@@ -1,3 +1,15 @@
+### April 13
+
+Met with client. Client wants to be offline.
+
+Can see full page and stores last read location. Location saved to server. 
+
+Can add users (students) on webapp. Can assign new books to students.
+
+* upload new books to server
+* access books offline using localStorage
+* webserver and video
+
 ### March 16
 
 John Philips has dropped the class. Andrew and Stephen did not show.

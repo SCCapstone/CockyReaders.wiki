@@ -93,3 +93,9 @@ Looked into getting the ebook to take up the whole ipad screen.
 
 **3/30**
 Added more Epub books to the childrens library. Also added some more buttons to the Admin view and added the home_icon to the img folder so we can pull from that.
+
+**4/6**
+Looked into more templates to use for building our project website. Narrowed down a few of them.
+
+**4/13**
+Vidal meeting. 

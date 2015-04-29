@@ -99,3 +99,21 @@ Looked into more templates to use for building our project website. Narrowed dow
 
 **4/13**
 Vidal meeting. 
+
+**4/17**
+Major work on the website done. Title, pictures, color scheme, some words.
+
+**4/19** 
+Added the video to the website. Also finished up the website.
+
+**4/24** 
+Tried to implement a congrats page for after the user completes a book. Will try again soon.
+
+**4/25** 
+Tried again, having issues linking the page to the end of a book.
+
+**4/28**
+Prepared for presentation.
+
+**4/29** 
+Presentation went well!!
